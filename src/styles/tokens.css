@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --paper: #000000;
+  --paper-raised: #0a0a0a;
+  --paper-card: #070707;
+  --paper-deep: #040404;
+
+  /* Ink */
+  --ink: #cdc4ba;
+  --ink-bright: #e7e0d7;
+  --ink-dim: #b0a9a0;
+  --ink-muted: #958f87;
+  --ink-faint: #807a73;
+
+  /* Signal */
+  --signal: #ce5e32;
+  --signal-bright: #e37a4d;
+
+  /* Lines and tints */
+  --line: rgba(205, 196, 186, 0.26);
+  --line-soft: rgba(205, 196, 186, 0.13);
+  --line-strong: rgba(205, 196, 186, 0.42);
+  --tint: rgba(205, 196, 186, 0.05);
+  --tint-2: rgba(205, 196, 186, 0.09);
+  --tint-on-bone: rgba(0, 0, 0, 0.08);
+
+  /* Type */
+  --f-sans: var(--font-geologica), "Segoe UI", system-ui, sans-serif;
+  --f-mono: var(--font-martian-mono), ui-monospace, "Cascadia Mono", monospace;
+  --f-display: var(--font-grenze-gotisch), "Iowan Old Style", Georgia, serif;
+
+  /* Metrics */
+  --cut: 7px;
+  --cut-lg: 14px;
+  --gutter: clamp(1.15rem, 4vw, 3rem);
+  --max: 1240px;
+  --wide: 1440px;
+  --section-y: clamp(3.5rem, 7vw, 6rem);
+  --header-h: 88px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ease-press: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --snap: 90ms;
+  --move: 170ms;
+  --swap: 210ms;
+}
