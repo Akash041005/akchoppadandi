@@ -3,7 +3,6 @@ import { Geologica, Grenze_Gotisch, Martian_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/chrome/SiteHeader";
 import { SiteFooter } from "@/components/chrome/SiteFooter";
-import { CustomCursor } from "@/components/chrome/CustomCursor";
 import { ProjectsProvider } from "@/components/projects/ProjectsProvider";
 
 const geologica = Geologica({
@@ -92,7 +91,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <ProjectsProvider>
-          <CustomCursor />
           <SiteHeader />
           <main id="main">{children}</main>
           <SiteFooter />

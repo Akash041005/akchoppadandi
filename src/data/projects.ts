@@ -75,8 +75,13 @@ export const projects: Project[] = [
         href: "https://github.com/Akash041005/nueronixlearn-bn",
         kind: "source",
       },
+      {
+        label: "Live at neuronixlearn.com",
+        href: "https://neuronixlearn.com/",
+        kind: "live",
+      },
     ],
-    note: "Both repositories are public. No live demo link was provided, so none is shown.",
+    note: "Both repositories are public. The live app is at neuronixlearn.com.",
     art: "neuronix",
   },
   {

@@ -13,6 +13,7 @@ import {
 } from "react";
 import { getProject } from "@/data/projects";
 import { ProjectEmblem } from "@/components/art/ProjectEmblem";
+import { CustomCursor } from "@/components/chrome/CustomCursor";
 
 type ProjectDialogValue = {
   openProject: (id: string) => void;
@@ -79,6 +80,8 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
   return (
     <ProjectDialogContext.Provider value={contextValue}>
       {children}
+
+      {!openId && <CustomCursor />}
 
       <dialog
         ref={dialogRef}
@@ -176,6 +179,8 @@ export function ProjectsProvider({ children }: { children: ReactNode }) {
             </div>
           </div>
         ) : null}
+
+        {openId && <CustomCursor />}
       </dialog>
     </ProjectDialogContext.Provider>
   );
