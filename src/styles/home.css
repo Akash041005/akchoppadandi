@@ -111,6 +111,20 @@
   }
 }
 
+/* Hover response: brighten the hero artwork when the cover is pointed at. */
+.cover__art .art > svg {
+  transition: filter var(--move) var(--ease-out);
+}
+
+.cover:hover .cover__art .art > svg {
+  filter: brightness(1.15) contrast(1.06);
+}
+
+/* Stronger hover glow on the hero CTAs. */
+.cover .acts .l-plaque:hover {
+  box-shadow: 0 0 18px rgba(227, 122, 77, 0.35);
+}
+
 .cover__in {
   position: relative;
   z-index: 2;

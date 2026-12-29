@@ -81,7 +81,7 @@ Run on 2026-12-29 against the production build:
 
 - The frieze `<img>` tags use `loading="lazy"`. Full-page screenshot tools that do not scroll will capture the frieze band as black; scrolling visitors see it.
 - Build prints the Turbopack workspace-root warning because a `package-lock.json` exists in a parent directory.
-- Nothing is committed. The repository has no commits yet.
+- Committed and pushed to https://github.com/Akash041005/akchoppadandi.git (master branch).
 
 ## Next steps
 

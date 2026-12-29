@@ -424,13 +424,23 @@ svg:hover,
   transform: none;
 }
 
-/* Hero headings: change color on hover so the title responds to the pointer. */
+/* Hero headings: change color and glow on hover so the title responds to the pointer. */
 .hero-title {
-  transition: color var(--move) var(--ease-out);
+  transition: color var(--move) var(--ease-out), text-shadow var(--move) var(--ease-out), transform var(--snap) var(--ease-press);
+  display: inline-block;
 }
 
 .hero-title:hover {
-  color: var(--ink-bright);
+  color: var(--signal-bright);
+  text-shadow: 0 0 14px rgba(227, 122, 77, 0.45);
+  transform: scale(1.015);
+}
+
+.hero-title:focus-visible {
+  color: var(--signal-bright);
+  text-shadow: 0 0 14px rgba(227, 122, 77, 0.45);
+  outline: 2px solid var(--signal-bright);
+  outline-offset: 6px;
 }
 
 /* Inline text link, underlined, bone on hover. */
